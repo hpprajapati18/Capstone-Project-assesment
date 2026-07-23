@@ -1,0 +1,44 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "productName": "Aero Wireless Headphones",
+      "price": 7499,
+      "offerPrice": 5999,
+      "photo": "",
+      "qty": 18,
+      "description": "Over-ear wireless headphones with active noise cancellation and 40-hour battery life.",
+      "addedDate": "2026-07-18"
+    },
+    {
+      "id": 2,
+      "productName": "Motion Runner Sneakers",
+      "price": 4999,
+      "offerPrice": 3899,
+      "photo": "",
+      "qty": 7,
+      "description": "Lightweight everyday running shoes with a responsive foam sole and breathable upper.",
+      "addedDate": "2026-07-19"
+    },
+    {
+      "id": 3,
+      "productName": "Pulse Smart Watch",
+      "price": 9999,
+      "offerPrice": 8499,
+      "photo": "",
+      "qty": 3,
+      "description": "Fitness-focused smart watch with GPS, heart-rate tracking, and a bright AMOLED display.",
+      "addedDate": "2026-07-20"
+    },
+    {
+      "id": 4,
+      "productName": "Metro Travel Backpack",
+      "price": 3299,
+      "offerPrice": 2799,
+      "photo": "",
+      "qty": 0,
+      "description": "Water-resistant 24L backpack with a padded laptop sleeve and hidden security pocket.",
+      "addedDate": "2026-07-21"
+    }
+  ]
+}
